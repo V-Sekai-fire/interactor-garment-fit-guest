@@ -1,4 +1,4 @@
-# interactor-garment-fit
+# interactor-garment-fit-guest
 
 The garment fit stage as a godot-sandbox guest: an intersection-free retargeting solve with a signed-distance sampler emitted from Lean.
 
@@ -9,10 +9,14 @@ phase per call, and the same sources build natively as the reference the guest i
 signed-distance spline sampler the solver uses is written and checked in Lean, then emitted to
 C++ and Slang under `kernels/`.
 
-## Build
+## Build and run
 
 There is no standalone build. `transport-meshing-pen` builds the guest from a workspace checkout,
 which places this repository beside the guest runtime and headers it links (RFD66606-2294).
+
+## Status
+
+The `lean` workflow builds the Lean sampler. No workflow here builds the guest ELF; `transport-meshing-pen` does.
 
 ## Licence
 

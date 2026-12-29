@@ -11,12 +11,12 @@ C++ and Slang under `kernels/`.
 
 ## Build and run
 
-There is no standalone build. `transport-meshing-pen` builds the guest from a workspace checkout,
-which places this repository beside the guest runtime and headers it links (RFD66606-2294).
+There is no standalone build. `cmake/fit.cmake` defines the guest for a parent CMake project, in a workspace checkout
+that places this repository beside the guest runtime and headers it links (RFD66606-2294).
 
 ## Status
 
-The `lean` workflow builds the Lean sampler. No workflow here builds the guest ELF; `transport-meshing-pen` does.
+The `lean` workflow builds the Lean sampler. No workflow builds the guest ELF.
 
 ## Licence
 
